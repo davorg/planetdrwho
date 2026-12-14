@@ -1,3 +1,5 @@
+***Note:*** This repo is archived and the website no longer exists.
+
 # Planet Dr Who
 
 This repo contains the code and data that powers the site [Planet Doctor Who](https://drwho.theplanetarium.org).
